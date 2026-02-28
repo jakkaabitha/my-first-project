@@ -1,12 +1,11 @@
 public class Main {
     public static void main(String[] args) {
-        // Create an 'instance' of your Calculator class
         Calculator myCalc = new Calculator();
         
-        // Use the 'add' method from the other file
-        int sum = myCalc.add(10, 25);
-        
-        System.out.println("Hello! Main is now talking to Calculator.");
-        System.out.println("The result of the calculation is: " + sum);
+        System.out.println("--- My GitHub Calculator ---");
+        System.out.println("Addition (10 + 5): " + myCalc.add(10, 5));
+        System.out.println("Subtraction (20 - 8): " + myCalc.subtract(20, 8));
+        System.out.println("Multiplication (4 * 7): " + myCalc.multiply(4, 7));
+        System.out.println("Division (10 / 3): " + myCalc.divide(10, 3));
     }
 }
