@@ -1,12 +1,25 @@
 public class Calculator {
-    // A simple method to add two numbers
+    // Addition
     public int add(int a, int b) {
         return a + b;
     }
 
-    public static void main(String[] args) {
-        Calculator myCalc = new Calculator();
-        int result = myCalc.add(5, 10);
-        System.out.println("The sum of 5 and 10 is: " + result);
+    // Subtraction
+    public int subtract(int a, int b) {
+        return a - b;
+    }
+
+    // Multiplication
+    public int multiply(int a, int b) {
+        return a * b;
+    }
+
+    // Division (using double for decimal results)
+    public double divide(double a, double b) {
+        if (b == 0) {
+            System.out.println("Error! Division by zero.");
+            return 0;
+        }
+        return a / b;
     }
 }
